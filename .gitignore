@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Virtual environments
+backend/env/
+
+# Logs
+*.log
+backend/uvicorn*.log
+
+# Outputs
+backend/result.png
+
+# OS
+.DS_Store
+Thumbs.db
